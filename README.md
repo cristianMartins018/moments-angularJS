@@ -1,59 +1,57 @@
-# Moments
+📸 Moments – Frontend
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.2.1.
+Este é o frontend do projeto Moments, desenvolvido com AngularJS, que se integra à API construída em AdonisJS.
+O sistema permite que usuários registrem seus melhores momentos, enviem imagens e interajam com outros usuários por meio de comentários.
 
-## Development server
+---
 
-To start a local development server, run:
+🚀 Tecnologias Utilizadas
 
-```bash
-ng serve
-```
+  AngularJS
+   – Framework JavaScript para construção de SPAs
+  
+  HTML5
+   e CSS3
+  
+  TypeScript
+  
+  Angular HttpClient
+   – Comunicação com a API
+  
+  AdonisJS (Backend)
+   – API REST utilizada
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+---
 
-## Code scaffolding
+💡 Funcionalidades
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+🖼️ Cadastro de Momentos com título, descrição e imagem
+  
+📃 Listagem de Momentos com informações e data de criação
+  
+💬 Comentários para interação entre usuários
+  
+🔍 Visualização individual de momentos
+  
+🔗 Integração direta com o backend AdonisJS
 
-```bash
-ng generate component component-name
-```
+---
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+🔗 Endpoints da API
 
-```bash
-ng generate --help
-```
+  O frontend consome os seguintes endpoints da API AdonisJS:
+  
+  | Método     | Endpoint                          | Descrição                                         |
+| :--------- | :-------------------------------- | :------------------------------------------------ |
+| **GET**    | `/api/moments`                    | Lista todos os momentos cadastrados               |
+| **POST**   | `/api/moments`                    | Cria um novo momento (título, descrição e imagem) |
+| **GET**    | `/api/moments/:id`                | Retorna os detalhes de um momento específico      |
+| **DELETE** | `/api/moments/:id`                | Remove um momento do sistema                      |
+| **GET**    | `/api/get-image/:image`           | Retorna a imagem associada a um momento           |
+| **POST**   | `/api/moments/:momentId/comments` | Adiciona um comentário a um momento               |
 
-## Building
+---
 
-To build the project run:
+🧠 Sobre o Projeto
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+  O Moments foi criado para proporcionar um ambiente simples e interativo onde os usuários podem registrar momentos importantes de suas vidas e trocar experiências com outras pessoas.
