@@ -1,0 +1,21 @@
+<div class="home-container">
+    <h1>Veja o que estão compartilhando</h1>
+    <div class="search-container">
+        <form>
+            <fa-icon [icon]="faSearch"></fa-icon>
+            <input type="text" placeholder="Ou busque por um momento..." (input)="search($event)">
+        </form>
+    </div>
+    @for(moment of moments; track moment.id){
+        <div class="moment">
+            <img src="{{baseApiUrl}}api/get-image/{{moment.image}}" alt="{{moment.title}}">
+            <h3>{{moment.title}}</h3>
+            <p class="date">Em: {{moment.createdAt}}</p>
+            <p>Comentários: {{moment.comments!.length}}</p>
+            <a routerLink="moments/{{moment.id}}">Detalhes</a>
+        </div>
+    }@empty {
+        <h3>Não há momentos cadastrados! 
+        <a routerLink="/moments/new">Cadastrar um momento</a></h3>
+    }
+</div>
